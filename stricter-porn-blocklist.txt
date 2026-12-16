@@ -34,3 +34,5 @@
 0.0.0.0 manhwa.club
 0.0.0.0 toongod.org
 0.0.0.0 www.toongod.org
+0.0.0.0 m.poringa.net
+0.0.0.0 poringa.net
