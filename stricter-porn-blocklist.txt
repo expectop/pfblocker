@@ -1,0 +1,36 @@
+# Title: Stricter Porn Block List
+# Description: Adult content domains
+# Homepage: https://github.com/blocklistproject/Lists
+# License: MIT
+# Last modified: 01/24/2026
+# Format: hosts
+# Entries: 1
+# URL: 
+#
+# This list is maintained by Toby Sundstrom
+# https://github.com/Potterfanz/Stricter-porn-blocklist
+#
+
+0.0.0.0 ersties.com
+0.0.0.0 soundgasm.net
+0.0.0.0 whyp.it
+0.0.0.0 hotaudio.net
+0.0.0.0 audiochan.com
+0.0.0.0 toonily.com
+0.0.0.0 pornwa.club
+0.0.0.0 manhwa18.net
+0.0.0.0 hentai2read.com
+0.0.0.0 manhwahentai.me
+0.0.0.0 hentai20.com
+0.0.0.0 mangahentai.me
+0.0.0.0 manytoon.com
+0.0.0.0 hentaidexy.com
+0.0.0.0 manhwa18.cc
+0.0.0.0 hentaiwebtoon.com
+0.0.0.0 webhentai.net
+0.0.0.0 hentaimanhwa.org
+0.0.0.0 manhwa68.com
+0.0.0.0 hiperdex.com
+0.0.0.0 manhwa.club
+0.0.0.0 toongod.org
+0.0.0.0 www.toongod.org
